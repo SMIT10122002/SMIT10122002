@@ -52,13 +52,6 @@ Integrated CoinGecko API
 Advanced charts using Recharts
 Optimized API calls with state management
 
-📌 Resume Scorer (24-Hour Build)
-
-⚡ Fast UI-focused project
-Pixel-perfect UI from Figma
-Dark/Light mode + animations
-Deployed on Vercel
-
 📜 Certifications
 Python & Java – Spoken Tutorial (2024)
 Web Development (HTML, CSS, JS) – IBM (2024)
